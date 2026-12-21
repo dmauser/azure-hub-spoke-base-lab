@@ -19,8 +19,13 @@
         },
         "gatewaySku": {
             "type": "string",
-            "defaultValue": "VpnGw1",
+            "defaultValue": "VpnGw1AZ",
             "allowedValues": [
+                "VpnGw1AZ",
+                "VpnGw2AZ",
+                "VpnGw3AZ",
+                "VpnGw4AZ",
+                "VpnGw5AZ",
                 "VpnGw1",
                 "VpnGw2",
                 "VpnGw3",
